@@ -235,7 +235,7 @@ main {
 .player-shell {
   position: relative;
   margin: 0 auto;
-  max-width: 940px;
+  max-width: min(940px, calc(76vh * 4 / 3));
   padding: 8px;
   border: 1px solid var(--line);
   border-radius: calc(var(--radius) + 8px);
@@ -258,7 +258,7 @@ main {
 .player-ratio {
   position: relative;
   width: 100%;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 4 / 3;
   border-radius: var(--radius);
   overflow: hidden;
   background: #000;
@@ -420,7 +420,7 @@ main {
     margin-inline: 0.75rem;
     padding: 6px;
   }
-  .player-ratio { aspect-ratio: 16 / 10; }
+  .player-ratio { aspect-ratio: 4 / 3; }
 
   .facts { gap: 0.4rem; padding-inline: 0.9rem; }
   .facts__item { padding: 0.35rem 0.7rem; }
